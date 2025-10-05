@@ -1,10 +1,10 @@
 # 🏆 **Hack-Aura: The World's First Fully Autonomous AI Company**
 
-> **🚀 ASI Alliance Hackathon Entry - Revolutionary AI-Only Organization with Token Holder Governance**
+> ** Revolutionary AI-Only Organization with Token Holder Governance**
 
 ## 🎯 **What We're Building**
 
-**Hack-Aura** is a groundbreaking proof-of-concept for the world's first **fully autonomous AI company** with zero human employees. Our system demonstrates how AI agents can operate as a complete corporate hierarchy, making strategic decisions, developing products, and generating revenue - all while being governed by token holders through decentralized voting.
+**NO-MAN** is a groundbreaking proof-of-concept for the world's first **fully autonomous AI company** with zero human employees. Our system demonstrates how AI agents can operate as a complete corporate hierarchy, making strategic decisions, developing products, and generating revenue - all while being governed by token holders through decentralized voting.
 
 ### 🌟 **The Vision**
 Imagine a company where:
@@ -17,7 +17,6 @@ Imagine a company where:
 
 **This isn't the future - this is happening NOW.**
 
-## 🏆 **Hackathon Achievements & Innovation**
 
 ### 🥇 **ASI Alliance Technology Integration**
 - ✅ **ASI:One LLM**: Fully integrated Web3-native AI across all agents
